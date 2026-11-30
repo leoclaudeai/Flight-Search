@@ -4,46 +4,27 @@
     "route": "HKG-HND",
     "prices_found": [],
     "cheapest": null,
-    "scraped_at": "2026-11-29T11:22:33.635499"
+    "scraped_at": "2026-11-30T12:49:09.229472"
   },
   {
     "date": "2026-12-09",
     "route": "HKG-HND",
-    "prices_found": [
-      2848,
-      2978,
-      4832,
-      4857,
-      5023,
-      5529,
-      6269,
-      7057
-    ],
-    "cheapest": 2848,
-    "scraped_at": "2026-11-29T11:22:44.768101"
+    "prices_found": [],
+    "cheapest": null,
+    "scraped_at": "2026-11-30T12:49:20.354053"
   },
   {
     "date": "2026-12-16",
     "route": "HKG-HND",
-    "prices_found": [
-      2098,
-      2848,
-      2978,
-      3075,
-      3178,
-      4729,
-      5459,
-      5473,
-      7517
-    ],
-    "cheapest": 2098,
-    "scraped_at": "2026-11-29T11:22:55.973947"
+    "prices_found": [],
+    "cheapest": null,
+    "scraped_at": "2026-11-30T12:49:31.457269"
   },
   {
     "date": "2026-12-23",
     "route": "HKG-HND",
     "prices_found": [],
     "cheapest": null,
-    "scraped_at": "2026-11-29T11:23:06.834549"
+    "scraped_at": "2026-11-30T12:49:42.692115"
   }
 ]
